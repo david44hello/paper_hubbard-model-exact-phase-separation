@@ -1,0 +1,24 @@
+# Light Doping Splits the Hubbard Model into Hole-Poor and Hole-Rich Phases at Every Fixed Strong Repulsion U
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-24)  
+**Permanent record:** https://mathpreprints.org/DSPXW.KSXGL  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25595983  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595982
+
+## Abstract
+
+We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. Emery, Kivelson and Lin argued in 1990, for the t-J model, that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove for the Hubbard model at every fixed large repulsion U that there are two phases, one of which has a much smaller density of holes than the other. We do not know if this smaller density is zero. The energy per site is exactly an affine function of the doping on an interval. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the lower end of this interval tends to zero as U → ∞, and the upper end tends to a constant, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. In the ground states at densities inside of this interval, on arbitrarily large coarse-graining scales and for suitable divisions into cubes, nearly all cubes have either a very small density of missing electrons, or a density at least close to the one at the upper end of the interval. Thus the segregation persists on arbitrarily large scales in the thermodynamic limit. In particular, the holes do not form drops with a fixed finite characteristic size. The result is stable under small perturbations of the Hamiltonian. In the companion papers this was proved for the t-J model, where a region without holes contains no charges at all. In the Hubbard model such a region contains virtual pairs of an empty and a doubly occupied site, every local count of the charges sees them with a small probability, and this gives an error proportional to the volume. We avoid this measurement. We never look into the interior of a region with few holes, and compare the slopes of the energy at a small and at a larger density.
+
+## Contents
+
+- `paper/hubbard_model_two_phases_v1.pdf`: the paper (v1, 23 pages).
+- `paper/hubbard_model_two_phases_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
