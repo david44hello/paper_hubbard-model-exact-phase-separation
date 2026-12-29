@@ -1,9 +1,9 @@
 # Light Doping Splits the Hubbard Model into Hole-Poor and Hole-Rich Phases at Every Fixed Strong Repulsion U
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-24)  
+**Version:** `v2` (2026-12-29)  
 **Permanent record:** https://mathpreprints.org/DSPXW.KSXGL  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25595983  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25746974  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595982
 
 ## Abstract
@@ -12,22 +12,23 @@ We consider the Hubbard model with nearest-neighbor hopping on the square and on
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/main/lean (checked with lake comparator and nanoda 0.4.32).
+Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/main/lean
 
-Theorem numbers as in version 1 of the paper.
+The Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization proves all four Section 1 headline results of version 2 (`Theorem 1.1`, `Corollary 1.2`, `Theorem 1.3`, and `Theorem 1.4`) for both the square lattice (`d = 2`) and the simple cubic lattice (`d = 3`) across `4` compared declarations (`ExactHubbard.theorem_1_1_proved`, `ExactHubbard.corollary_1_2_proved`, `ExactHubbard.theorem_1_3_proved`, and `ExactHubbard.theorem_1_4_proved`) verified against `PhaseChallenge.lean` with `lake comparator` and independently checked with `nanoda` (`0.4.32`). All four declarations are proved unconditionally using only Lean's three standard axioms, with no external literature hypotheses, no extra axioms, no external computer checks, no `native_decide`, and no steps of the paper's own deduction assumed. See [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) for exact statements and verification instructions.
 
-All four Section 1 results (`Theorem 1.1`, `Corollary 1.2`, `Theorem 1.3`, `Theorem 1.4`) are proved unconditionally in dimensions `d = 2` and `d = 3` using only Lean's three standard axioms, with no external theorems assumed. See [`lean/README.md`](lean/README.md) and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for the statement map and reproduction instructions.
+Theorem numbers as in version 2 of the paper.
 
 Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_hubbard-model-exact-phase-separation/
 
 ## Contents
 
-- `paper/hubbard_model_two_phases_v1.pdf`: the paper (v1, 23 pages).
-- `paper/hubbard_model_two_phases_v1.tex`: its LaTeX source.
-- `lean/`: verified Lean 4 formalization (`lean/README.md`, `lean/WHAT_TO_READ.md`, `lean/PhaseChallenge.lean`, `lean/RegistrySolution.lean`).
-- `LICENSE`, `NOTICE`, `third_party/Apache-2.0.txt`: licensing terms and attribution for retained earlier Apache-2.0 material.
-- `timestamps/`: independent RFC 3161 and OpenTimestamps cryptographic proofs.
-- `SHA256SUMS`: checksums of the repository files.
+- `paper/hubbard_model_two_phases_v2.pdf`: the paper (v2, 23 pages).
+- `paper/hubbard_model_two_phases_v2.tex`: its LaTeX source.
+- `lean/`: the Lean 4 formalization.
+- `third_party/`: required license texts for earlier or third-party material.
+- `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
