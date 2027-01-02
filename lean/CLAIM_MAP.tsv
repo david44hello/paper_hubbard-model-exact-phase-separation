@@ -1,0 +1,17 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1	Section 1	ExactHubbard.theorem_1_1_proved	PROVED	Both dimensions. The thermodynamic limit and exact affinity on the closed interval at fixed large repulsion.	yes
+Corollary 1.2	Section 1	ExactHubbard.corollary_1_2_proved	PROVED	Both endpoints, attainment of the largest interval and both scaled limits.	yes
+Theorem 1.3	Section 1	ExactHubbard.theorem_1_3_proved	PROVED	Pure and mixed ground states on sufficiently large even tori, with one translation chosen for each state and family of cubes. There is no upper length cutoff.	yes
+Theorem 1.4	Section 1	ExactHubbard.theorem_1_4_proved	PROVED	Fixed translation-invariant lattice interaction across torus sizes for each repulsion. The norm bound is uniform in the range class.	yes
+Lemma 2.1	Section 2	ExactHubbard.lemma_2_1_proved	PROVED	One uniform periodic rotation, smooth-charge bound and common recipe for every allowed perturbation.	no
+Lemma 3.1	Section 3	ExactHubbard.lemma_3_1_proved	PROVED	Tilted energy bound. Remove.every_site gives the sitewise doublon bound for minimizers of the tilted energy. Remove.few_mixed extends the energy inequality to finite ensembles.	no
+Lemma 4.1	Section 4	ExactHubbard.lemma_4_1_proved	PROVED	Mixed blocks, expanded parents and contour neighborhoods for all permitted integer scale ratios.	no
+Lemma 5.1	Section 5	ExactHubbard.lemma_5_1_proved	PROVED	Full electron space with occupancy-dependent angles. The proof includes an arbitrary finite auxiliary record via tree_with_records.	no
+Lemma 5.2	Section 5	ExactHubbard.cutoff_5_2_proved	PROVED	For the product cutoffs prescribed in Section 4. Includes the single-cube case and unbounded supports at all depths. The broader arbitrary-grid target in RegistryChallenge is unproved.	no
+Proposition 5.3	Section 5	ExactHubbard.Layout.uniform_cutoff_chain	PROVED	For the prescribed product cutoffs. The site tilt is a function of the leaf alone. The threshold for c₅ precedes b and M. The top error ℓ exp(−ℓ/6) depends only on the top side ℓ.	no
+Proposition 6.1	Section 6	ExactHubbard.Join.low_finite	PROVED	For all compatible L ≥ 3 under the finite-volume interaction bounds. All product shifts with the stated weight bound, both input ensembles on the full electron space and any site tilt taking values in [0, U/4].	no
+Corollary 6.2	Section 6	ExactHubbard.corollary_6_2_proved	PROVED	Includes pressure control in all electron sectors and the vacancy count of the reference state.	no
+Proposition 7.1	Section 7	ExactHubbard.aligned_7_1_proved	PROVED	The torus side is a multiple of both the block side and the dyadic period, as in [9, Proposition 7.1] and [10, Proposition 6.1]. Any first ensemble and a reference with grand energy at most (−pL + ε) times volume for 0 ≤ ε ≤ 1. All allowed selections in 3D and 0.466 ≤ α < 1/(π−1) in 2D. The distinct target in RegistryChallenge.lean without the 2D alignment remains open.	no
+Proposition 8.1	Section 8	ExactHubbard.cutoff_8_1_proved	PROVED	For the prescribed product grid with a base side divisible by the dyadic period. Includes the mixed, solid and uniform records in both dimensions.	no
+Proposition 9.1	Section 9	ExactHubbard.cutoff_9_1_proved	PROVED	For the prescribed product grid with a base side divisible by the dyadic period. Includes the expected low volume and the contour payment.	no
+Proposition 9.2	Section 9	ExactHubbard.proposition_9_2_proved	PROVED	The thermodynamic limit, convexity, sector tests and aggregate estimate give the equality of supporting slopes.	no

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "PhaseChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "enable_nanoda": true,
+  "theorem_names": [
+    "ExactHubbard.theorem_1_1_proved",
+    "ExactHubbard.corollary_1_2_proved",
+    "ExactHubbard.theorem_1_3_proved",
+    "ExactHubbard.theorem_1_4_proved"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

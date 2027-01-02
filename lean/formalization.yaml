@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: "Light Doping Splits the Hubbard Model into Hole-Poor and Hole-Rich Phases at Every Fixed Strong Repulsion U"
+  description: >-
+    In the repulsive Hubbard model on the square and simple cubic lattices,
+    Theorem 1.1 proves existence of the excess energy per site on [0,1]
+    along even tori. Write R = (U/4)^(1/(d+2)) and c = rho_* R^(-d).
+    For 0 < nu < 1/2 and sufficiently large fixed U the energy is affine
+    on [nu c, (1-nu)c]. The affine function may have a nonzero intercept.
+    Corollary 1.2 gives the limiting scaled endpoints of the maximal
+    affine interval through c/2. Theorem 1.3 bounds the expected fraction
+    of cubes with intermediate signed charge after a common translation.
+    Theorem 1.4 proves existence and affinity under small fixed
+    translation-covariant perturbations of bounded range.
+  authors: [Dave Goel]
+  responsible_maintainers: [Dave Goel]
+  license: CC-BY-NC-SA-4.0
+classification:
+  arxiv: [math-ph, cond-mat.str-el]
+  msc2020: [82B10, 82B20, 82B26, 81V74]
+sources:
+  - title: "Light Doping Splits the Hubbard Model into Hole-Poor and Hole-Rich Phases at Every Fixed Strong Repulsion U"
+    authors: [Dave Goel]
+    type: paper
+    relationship: formalizes
+    id: "10.5281/zenodo.25595982"
+    location: "https://doi.org/10.5281/zenodo.25595983"
+    note: "Version 1. The theorem numbers and statements refer to this edition."
+related_formalizations:
+  - id: "https://github.com/david44hello/paper_energy-of-doped-holes-hubbard-model/tree/11fdc534805b04627ec5d240b4eee15b6136ec53"
+    relationship: builds-on
+    note: >-
+      Reuses the lattice and Fock definitions, local coexistence bounds
+      and energy estimates for the Hubbard model. NOTICE lists Apache-2.0 sources and adaptations. The comparison
+      here proves exact affinity at fixed U in the positive-density band, endpoint limits, the spatial estimate and stability.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+  - name: mathlib
+    version: v4.35.0
+status:
+  scope: >-
+    The four comparisons cover all three theorems and the corollary in
+    Section 1, with direct proofs in dimensions two and three. No theorem
+    of the paper, external result or computer calculation is an input.
+    The proof uses aligned torus sizes in its joining estimate and
+    prescribed product cutoffs in the intermediate grid estimates.
+    The four comparison placeholders belong only to PhaseChallenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  known_gaps:
+    - "The unaligned planar variant of Proposition 7.1 and arbitrary-grid variants of Lemma 5.2 and Propositions 5.3, 8.1 and 9.1 are outside the comparison and remain open."
+automation:
+  methods:
+    - method: agent
+      models: [Gemini, ChatGPT]
+      tool_setup: "Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    The energy limit is included explicitly. The spatial estimate holds for
+    mixed as well as pure states and allows nonempty disjoint families
+    covering at least 1-epsilon of the torus, including regular grids.
+    The interaction in Theorem 1.4 is fixed across system sizes.
+alignment:
+  namespace: ExactHubbard
+  statements:
+    - source: "Theorem 1.1"
+      lean: ExactHubbard.theorem_1_1_proved
+      module: PhaseChallenge
+      status: proved
+      note: "For d = 2, 3 and 0 < nu < 1/2, the excess energy exists on [0,1] and is affine on the closed interval [nu c,(1-nu)c] for all sufficiently large U."
+    - source: "Corollary 1.2"
+      lean: ExactHubbard.corollary_1_2_proved
+      module: PhaseChallenge
+      status: proved
+      note: "For large U the largest affine interval in [0,1] through c/2 exists. Its endpoints times R^d tend to zero and rho_* as U grows."
+    - source: "Theorem 1.3"
+      lean: ExactHubbard.theorem_1_3_proved
+      module: PhaseChallenge
+      status: proved
+      note: "For each tolerance epsilon > 0 and sufficiently large t, choose ell in [t,2t] with positive integer q = ell R. On all sufficiently large even tori in the stated density band, each ground state and covering family as above admits a translation for which the expected fraction of cubes with signed charge in [nu rho_* ell^d,(1-nu)rho_* ell^d] is at most epsilon."
+    - source: "Theorem 1.4"
+      lean: ExactHubbard.theorem_1_4_proved
+      module: PhaseChallenge
+      status: proved
+      note: "For fixed range r >= 1 and large U the limit and affinity persist under translation-covariant self-adjoint number-conserving interactions on connected sets of at most r sites, with the sum of norms through each site at most epsilon/U for some sufficiently small epsilon > 0."
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
